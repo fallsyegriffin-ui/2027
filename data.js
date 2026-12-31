@@ -139,7 +139,7 @@ window.SITE = {
     to: "Yerin",
     body: `I cant believe it’s only been 3 months since we first met each other, it feels like i've known you for years, but also like we still have so much more to do together. And every moment i get to be with you makes me feel more and more lucky that i get to spend each day with the most amazing kind loving cute person in the world.
 
-From the drone show on the first night, to asking you out in your room with my heart pounding, to our photobooth strips, my birthday, all those long school days in Waterloo, and staying at your place in London. AND MANY MANY MORE are memories, that I’m going to treasure and I hope we make in the future.
+From the drone show on the first night, to asking you out in your room with my heart pounding, to our photobooth strips, my birthday, all those long school days in Waterloo, and staying at your place in London. AND MANY MANY MORE are memories, that I’m going to treasure. And I hope we make many more memorise worthy of cherishing forever. 
 
 I know I haven't always been perfect, but I want you to know how much you mean to me, and that I'm going to keep showing up for you. And no matter what ups and downs our future holds, I’m still going to choose you and love you everyday no matter what happens!
 
